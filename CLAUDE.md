@@ -25,7 +25,8 @@ See [AGENTS.md](AGENTS.md) for coding conventions.
 ## Tech stack
 
 - **SvelteKit 3** + **Svelte 5** (runes), **TypeScript**, prerendered with
-  `@sveltejs/adapter-static` and hosted on Vercel
+  `@sveltejs/adapter-static` and hosted on Vercel at
+  <https://atopos.julianelda.io/> (the canonical URL in `src/app.html`)
 - **Bun** — package manager and runtime; the primary branch is `master`
 - **@sveltejs/enhanced-img** — card art as AVIF/WebP/JPEG at 384px
 - **@fontsource** — Cormorant Garamond 600, Cinzel 600, EB Garamond 400 and 400 italic, latin

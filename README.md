@@ -1,7 +1,7 @@
 # Atopos
 
 Draw one card from the Rider–Waite–Smith major arcana, read three words and a
-question, and shuffle it back.
+question, and shuffle it back: <https://atopos.julianelda.io/>
 
 ```
 bun install

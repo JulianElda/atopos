@@ -2,7 +2,9 @@
   "name": "atopos",
   "version": "0.0.1",
   "private": true,
+  "homepage": "https://atopos.julianelda.io/",
   "license": "MIT",
+  "repository": "github:JulianElda/atopos",
   "type": "module",
   "imports": {
     "#lib": "./src/lib",
