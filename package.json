@@ -1,0 +1,57 @@
+{
+  "name": "atopos",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#lib": "./src/lib",
+    "#lib/*": "./src/lib/*"
+  },
+  "scripts": {
+    "build": "vite build",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && tsc --noEmit -p src/service-worker",
+    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+    "dev": "vite dev",
+    "format": "oxfmt",
+    "lint": "oxlint && eslint .",
+    "prepare": "svelte-kit sync || echo \"\" && lefthook install",
+    "preview": "vite preview",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/eb-garamond": "^5.3.1"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
+    "@eslint/js": "^10.0.1",
+    "@julianelda/lexis": "^4.0.0",
+    "@sveltejs/adapter-static": "^4.0.1",
+    "@sveltejs/enhanced-img": "^1.0.1",
+    "@sveltejs/kit": "^3.5.1",
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "eslint-plugin-oxlint": "^1.97.0",
+    "eslint-plugin-perfectionist": "^5.14.0",
+    "eslint-plugin-svelte": "^3.24.1",
+    "fast-check": "^4.11.0",
+    "globals": "^17.15.0",
+    "lefthook": "^2.3.2",
+    "nano-staged": "^1.0.2",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "svelte": "^5.60.2",
+    "svelte-check": "^4.7.9",
+    "typescript": "~6.0.0",
+    "typescript-eslint": "^8.75.0",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  },
+  "packageManager": "bun@1.4.2"
+}

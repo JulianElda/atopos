@@ -1,0 +1,36 @@
+<!doctype html>
+<html
+  lang="en"
+  data-theme="oak">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Draw one card, read three words and a question." />
+    <link
+      rel="icon"
+      href="%sveltekit.assets%/favicon.svg"
+      type="image/svg+xml" />
+    <script>
+      // Runs before first paint, so a saved or system dark theme never flashes
+      // light first. The key and the fallback match src/lib/theme/theme.ts.
+      (function () {
+        var theme = "oak";
+        try {
+          var saved = localStorage.getItem("atopos.theme");
+          if (saved === "oak" || saved === "linen") theme = saved;
+          else if (matchMedia("(prefers-color-scheme: dark)").matches)
+            theme = "linen";
+        } catch (e) {}
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    %sveltekit.head%
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents">%sveltekit.body%</div>
+  </body>
+</html>

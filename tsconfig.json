@@ -1,0 +1,14 @@
+{
+  // SvelteKit 3 writes this base to node_modules/$app/tsconfig.json on
+  // `svelte-kit sync`. It already sets moduleResolution, allowJs, checkJs,
+  // skipLibCheck and the rest of the recommended options.
+  "extends": "$app/tsconfig",
+  "include": ["src", "test", "*"],
+  // The service worker has its own tsconfig, with the WebWorker lib.
+  "exclude": ["src/service-worker"],
+  "compilerOptions": {
+    "strict": true,
+    "sourceMap": true,
+    "erasableSyntaxOnly": true
+  }
+}

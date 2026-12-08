@@ -1,0 +1,116 @@
+/*
+ * Theme tokens, from the prototype (MainQuestion on the design canvas).
+ * src/app.html sets html[data-theme] before first paint; the candle flips it.
+ * Elements that use a token transition its colour, which is the theme
+ * cross-fade (R7.3). Gradients cannot transition, so the two table surfaces
+ * are separate layers that fade into each other (table.svelte).
+ */
+
+:root {
+  --font-body: "EB Garamond", serif;
+  --ease-out: cubic-bezier(0.2, 0.75, 0.2, 1);
+  --theme-fade: 600ms;
+  color-scheme: light;
+}
+
+:root[data-theme="oak"] {
+  --text: #33241a;
+  --muted: #5d4836;
+  --focus: #7a4f10;
+  --glow: rgba(255, 196, 110, 0.34);
+  --shadow: rgba(90, 58, 24, 0.3);
+  --card-back: #24304b;
+  --back-ink: #d7b46a;
+  --card-front: #f7efdf;
+  --card-ink: #3a2a20;
+  --card-border: rgba(0, 0, 0, 0.25);
+  --frame-line: rgba(147, 100, 26, 0.45);
+  --edge: #efe4cc;
+  --edge-2: #cdbf9f;
+  --mug: #fbf8f2;
+  --coffee: #3b2416;
+  --crema: #7a5030;
+  --jar: rgba(255, 255, 255, 0.4);
+  --jar-rim: rgba(140, 100, 55, 0.35);
+  --wax: #f4e7cb;
+  --wax-edge: #e2cfa6;
+  --paper: #fcf9f2;
+  --paper-line: rgba(80, 60, 40, 0.18);
+  --paper-ink: rgba(40, 40, 70, 0.55);
+  --pen: #1f2a3a;
+  --pen-tip: #c9a45c;
+}
+
+:root[data-theme="linen"] {
+  --text: #f1e8d6;
+  --muted: rgba(241, 232, 214, 0.76);
+  --focus: #ecc77e;
+  --glow: rgba(255, 184, 104, 0.3);
+  --shadow: rgba(0, 0, 0, 0.55);
+  --card-back: #3d2b2a;
+  --back-ink: #e6d3a3;
+  --card-front: #f3ead8;
+  --card-ink: #2a2638;
+  --card-border: rgba(0, 0, 0, 0.35);
+  --frame-line: rgba(118, 86, 26, 0.45);
+  --edge: #e8dcc0;
+  --edge-2: #bfb294;
+  --mug: #d8d2e6;
+  --coffee: #2a1a12;
+  --crema: #5a3a26;
+  --jar: rgba(255, 190, 120, 0.22);
+  --jar-rim: rgba(255, 206, 140, 0.55);
+  --wax: #f3e2c2;
+  --wax-edge: #d9b98a;
+  --paper: #e9e2d0;
+  --paper-line: rgba(60, 50, 80, 0.25);
+  --paper-ink: rgba(60, 40, 90, 0.55);
+  --pen: #d7b46a;
+  --pen-tip: #2a2638;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  /* The scene needs 1024 × 680 (R1.4); smaller windows scroll rather than squash. */
+  min-width: 1024px;
+  min-height: 680px;
+}
+
+body {
+  background: #1e1b2d;
+  color: var(--text);
+  font-family: var(--font-body);
+  transition: color var(--theme-fade) ease;
+}
+
+:root[data-theme="oak"] body {
+  background: #e4d0ad;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 4px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}

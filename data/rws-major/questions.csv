@@ -1,0 +1,331 @@
+#,Card,Type,Keyword,Question
+'0,The Fool,Adjective,fresh,What part of your usual day would look different if you saw it with fresh eyes tomorrow?
+'0,The Fool,Adjective,curious,What have you been curious about lately but haven't let yourself look into?
+'0,The Fool,Adjective,carefree,"When did you last feel carefree, and what was missing that's usually there?"
+'0,The Fool,Adjective,untested,Which belief about yourself is still untested?
+'0,The Fool,Adjective,open,What door have you kept closed that could be left open?
+'0,The Fool,Noun,beginning,"What's beginning in your life right now, even if it's small?"
+'0,The Fool,Noun,threshold,"What threshold are you standing at, and what's keeping you from stepping over it?"
+'0,The Fool,Noun,journey,"If this season of your life were a journey, what would you pack, and what would you leave behind?"
+'0,The Fool,Noun,freedom,"What would you do with an afternoon of complete freedom, and why aren't you doing it?"
+'0,The Fool,Noun,possibility,Which possibility have you dismissed too quickly?
+'0,The Fool,Verb,begin,What could you begin today if you didn't need to know how it ends?
+'0,The Fool,Verb,leap,Where are you waiting for certainty before you leap?
+'0,The Fool,Verb,explore,What corner of your everyday life have you never bothered to explore?
+'0,The Fool,Verb,trust,What would you do next if you trusted yourself a little more?
+'0,The Fool,Verb,wander,Where would you go if you let yourself wander for an afternoon with no plan?
+I,The Magician,Adjective,focused,What would you finish if you gave it one focused hour with nothing else open?
+I,The Magician,Adjective,deliberate,"Which of your daily habits did you choose deliberately, and which just happened?"
+I,The Magician,Adjective,steady,What small thing do you do steadily that adds up to more than it looks?
+I,The Magician,Adjective,practiced,What are you so practiced at that you forget it's a skill?
+I,The Magician,Adjective,capable,Where are you more capable than you give yourself credit for?
+I,The Magician,Noun,craft,What craft would you like to be known for in ten years?
+I,The Magician,Noun,intention,What intention would you set for tomorrow if you could only choose one?
+I,The Magician,Noun,will,"What do you want badly enough to make time for, even on a tired day?"
+I,The Magician,Noun,skill,Which skill would make the biggest difference to your life if you learned it this year?
+I,The Magician,Noun,initiative,What are you waiting for someone else to start that you could start yourself?
+I,The Magician,Verb,create,What would you make if nobody ever had to see it?
+I,The Magician,Verb,act,What's one thing you've been planning that you could act on before the day ends?
+I,The Magician,Verb,shape,What part of your week could you shape differently instead of just letting it happen?
+I,The Magician,Verb,focus,"Where is your attention scattered, and where would you rather it go?"
+I,The Magician,Verb,manifest,What idea has stayed in your head long enough that it deserves to become real?
+II,The High Priestess,Adjective,hidden,"What part of yourself do you keep hidden, even from people close to you?"
+II,The High Priestess,Adjective,quiet,What do you hear when the room goes quiet?
+II,The High Priestess,Adjective,veiled,What's behind the reason you usually give for avoiding something?
+II,The High Priestess,Adjective,inner,What is your inner voice saying that you keep talking over?
+II,The High Priestess,Adjective,unspoken,What's an unspoken rule you live by?
+II,The High Priestess,Noun,intuition,"When did your intuition turn out to be right, and what did it feel like at the time?"
+II,The High Priestess,Noun,mystery,What about your own behavior still puzzles you?
+II,The High Priestess,Noun,knowing,What do you already know about a decision you're pretending is still open?
+II,The High Priestess,Noun,secret,What secret wish have you never written down?
+II,The High Priestess,Noun,stillness,Where in your day could you find five minutes of stillness?
+II,The High Priestess,Verb,listen,Who or what have you not been listening to properly?
+II,The High Priestess,Verb,sense,"What do you sense is about to change, even without proof?"
+II,The High Priestess,Verb,wait,What would become clearer if you waited a little longer before deciding?
+II,The High Priestess,Verb,trust,Which gut feeling are you finding hardest to trust right now?
+II,The High Priestess,Verb,notice,What did you notice today but brush aside?
+III,The Empress,Adjective,abundant,Where in your life do you already have more than enough?
+III,The Empress,Adjective,nurturing,Who has nurtured you without asking for anything back?
+III,The Empress,Adjective,ripe,What idea or plan is ripe and ready to be acted on?
+III,The Empress,Adjective,generous,How could you be more generous with yourself this week?
+III,The Empress,Adjective,fertile,Which area of your life feels like fertile ground for something new?
+III,The Empress,Noun,growth,Where have you grown this year without noticing it at the time?
+III,The Empress,Noun,comfort,What gives you comfort that you don't let yourself enjoy often enough?
+III,The Empress,Noun,harvest,What effort from earlier in the year is finally paying off?
+III,The Empress,Noun,care,What in your life needs more care than you've been giving it?
+III,The Empress,Noun,beauty,What's something beautiful you walk past every day?
+III,The Empress,Verb,nurture,What small thing could you nurture daily until it grows?
+III,The Empress,Verb,tend,"Which relationship needs tending, even with a short message?"
+III,The Empress,Verb,grow,What would you like to grow into over the next year?
+III,The Empress,Verb,savor,What did you rush through today that deserved to be savored?
+III,The Empress,Verb,share,What do you have plenty of that you could share with someone?
+IV,The Emperor,Adjective,steady,What keeps you steady when everything else is busy?
+IV,The Emperor,Adjective,firm,Where do you need to be firmer with your boundaries?
+IV,The Emperor,Adjective,solid,What part of your life feels solid enough to build on?
+IV,The Emperor,Adjective,protective,"What are you protective of, and is it still worth guarding?"
+IV,The Emperor,Adjective,measured,Where would a more measured response serve you better than a quick one?
+IV,The Emperor,Noun,structure,"What structure in your week helps you, and which one just weighs you down?"
+IV,The Emperor,Noun,order,Which corner of your life would feel lighter if you put it in order?
+IV,The Emperor,Noun,authority,Where are you waiting for permission you don't actually need?
+IV,The Emperor,Noun,foundation,What foundation are you building now that future you will rely on?
+IV,The Emperor,Noun,discipline,What would a little more discipline make possible?
+IV,The Emperor,Verb,organize,What's one thing you could organize today that would ease tomorrow?
+IV,The Emperor,Verb,lead,"Where are people looking to you to lead, whether you asked for it or not?"
+IV,The Emperor,Verb,build,"What are you building, slowly, that nobody sees yet?"
+IV,The Emperor,Verb,decide,"Which decision have you been putting off, and what would settle it?"
+IV,The Emperor,Verb,protect,What do you need to protect your time or energy from?
+V,The Hierophant,Adjective,shared,"Which values do you share with the people you grew up with, and which have you left behind?"
+V,The Hierophant,Adjective,ancestral,What did your grandparents' generation know that yours has forgotten?
+V,The Hierophant,Adjective,familiar,What familiar routine still serves you well?
+V,The Hierophant,Adjective,inherited,Which habit did you inherit from your family without choosing it?
+V,The Hierophant,Adjective,common,What common advice turned out to be true for you?
+V,The Hierophant,Noun,tradition,"Which tradition would you like to keep going, or start?"
+V,The Hierophant,Noun,ritual,What small daily ritual makes a day feel like yours?
+V,The Hierophant,Noun,teaching,What's a lesson from a teacher or mentor that still comes back to you?
+V,The Hierophant,Noun,wisdom,What would you tell your younger self that you had to learn the hard way?
+V,The Hierophant,Noun,belonging,Where do you feel you belong without having to explain yourself?
+V,The Hierophant,Verb,learn,What would you study if it didn't have to be useful?
+V,The Hierophant,Verb,follow,"Whose example are you following, knowingly or not?"
+V,The Hierophant,Verb,honor,How could you honor someone who shaped who you are?
+V,The Hierophant,Verb,ask,What question have you been too proud or shy to ask someone?
+V,The Hierophant,Verb,practice,What would you get good at if you practiced it for ten minutes a day?
+VI,The Lovers,Adjective,mutual,"Which of your relationships feels most mutual, and what makes it that way?"
+VI,The Lovers,Adjective,tender,"When were you last tender with someone, or with yourself?"
+VI,The Lovers,Adjective,honest,What honest conversation are you avoiding?
+VI,The Lovers,Adjective,wholehearted,What could you commit to wholeheartedly instead of halfway?
+VI,The Lovers,Adjective,shared,What experience would you love to share with someone you care about?
+VI,The Lovers,Noun,union,What two parts of your life would work better if they were brought together?
+VI,The Lovers,Noun,choice,What choice are you facing where both options have something you want?
+VI,The Lovers,Noun,bond,What strengthened your closest bond the most?
+VI,The Lovers,Noun,harmony,"Where do your values and your actions line up, and where do they clash?"
+VI,The Lovers,Noun,devotion,"What are you devoted to, judging by where your time actually goes?"
+VI,The Lovers,Verb,choose,"If you had to choose again today, would you choose the same path?"
+VI,The Lovers,Verb,commit,What would change if you fully committed to one thing you're hedging on?
+VI,The Lovers,Verb,connect,"Who would you like to feel more connected to, and what's one step toward that?"
+VI,The Lovers,Verb,align,What would you change so your days line up better with what you care about?
+VI,The Lovers,Verb,embrace,What part of yourself are you ready to embrace instead of excuse?
+VII,The Chariot,Adjective,determined,What are you more determined about now than you were a year ago?
+VII,The Chariot,Adjective,steady,What steady pace could you keep up for the long run?
+VII,The Chariot,Adjective,focused,What goal deserves your focus more than the ones currently taking it?
+VII,The Chariot,Adjective,unwavering,"What do you stand by, no matter who disagrees?"
+VII,The Chariot,Adjective,driven,What drives you when no one is watching or keeping score?
+VII,The Chariot,Noun,momentum,Where do you already have momentum you could build on?
+VII,The Chariot,Noun,willpower,Where are you relying on willpower when a better system would do the work?
+VII,The Chariot,Noun,direction,"If you kept going exactly as you are, where would you be in a year?"
+VII,The Chariot,Noun,control,What are you trying to control that you could let steer itself?
+VII,The Chariot,Noun,progress,What progress have you made recently that you haven't acknowledged?
+VII,The Chariot,Verb,steer,"Which two pulls in your life are heading in different directions, and how could you steer between them?"
+VII,The Chariot,Verb,advance,What's the next small step that would move your biggest goal forward?
+VII,The Chariot,Verb,push,"Where do you need to push a little harder, and where should you ease off?"
+VII,The Chariot,Verb,commit,What deadline could you commit to that would get something moving?
+VII,The Chariot,Verb,persist,"What's worth persisting with, even though it's slower than you hoped?"
+VIII,Strength,Adjective,gentle,Where would a gentle approach work better than force?
+VIII,Strength,Adjective,quiet,What quiet strength do you have that others might not see?
+VIII,Strength,Adjective,steady,What helps you stay steady when you feel overwhelmed?
+VIII,Strength,Adjective,tender,What tender spot in you needs patience rather than fixing?
+VIII,Strength,Adjective,inner,What inner resource got you through your last hard stretch?
+VIII,Strength,Noun,courage,What would you do this week if you had just a bit more courage?
+VIII,Strength,Noun,patience,"Who or what is testing your patience, and what might it be teaching you?"
+VIII,Strength,Noun,compassion,Where could you show yourself the compassion you'd show a friend?
+VIII,Strength,Noun,resolve,"What have you quietly resolved to do, even if you haven't said it aloud?"
+VIII,Strength,Noun,calm,What brings you back to calm when you've lost it?
+VIII,Strength,Verb,soothe,What soothes you that doesn't involve a screen?
+VIII,Strength,Verb,endure,What have you endured that you're proud of getting through?
+VIII,Strength,Verb,soften,Where could you soften your stance without giving up what matters?
+VIII,Strength,Verb,persist,What small effort are you persisting with that deserves recognition?
+VIII,Strength,Verb,hold,"What do you need to hold on to right now, and what could you put down?"
+IX,The Hermit,Adjective,quiet,What would you hear yourself think if you had a whole quiet evening?
+IX,The Hermit,Adjective,inward,What have you learned by looking inward lately?
+IX,The Hermit,Adjective,patient,What answer are you waiting for that only time will bring?
+IX,The Hermit,Adjective,unhurried,What would an unhurried morning look like for you?
+IX,The Hermit,Adjective,solitary,What do you enjoy doing alone that you'd never do with company?
+IX,The Hermit,Noun,solitude,"How much time alone do you need, and are you getting it?"
+IX,The Hermit,Noun,retreat,"Where could you retreat to this week, not to hide, but to rest?"
+IX,The Hermit,Noun,wisdom,What hard-won wisdom would you pass on to someone just starting out?
+IX,The Hermit,Noun,silence,What does silence feel like to you: restful or uncomfortable?
+IX,The Hermit,Noun,insight,What insight about yourself surprised you this year?
+IX,The Hermit,Verb,reflect,"Looking back on the past month, what stands out most?"
+IX,The Hermit,Verb,withdraw,What could you step back from to give yourself more room?
+IX,The Hermit,Verb,seek,What are you really searching for beneath your current goals?
+IX,The Hermit,Verb,listen,What would you hear if you listened to yourself the way you listen to a friend?
+IX,The Hermit,Verb,wander,Where do your thoughts wander when you stop steering them?
+X,Wheel of Fortune,Adjective,turning,"What in your life is turning, whether you're ready or not?"
+X,Wheel of Fortune,Adjective,fateful,Which small decision turned out to be fateful?
+X,Wheel of Fortune,Adjective,sudden,"How do you usually react to sudden change, and how would you like to?"
+X,Wheel of Fortune,Adjective,shifting,What's shifting in your priorities lately?
+X,Wheel of Fortune,Adjective,lucky,"Where have you been lucky, and how could you pass some of that on?"
+X,Wheel of Fortune,Noun,change,What change are you resisting that might actually be good for you?
+X,Wheel of Fortune,Noun,cycle,What pattern keeps coming back around in your life?
+X,Wheel of Fortune,Noun,fortune,What good fortune do you take for granted?
+X,Wheel of Fortune,Noun,chance,What chance encounter changed the direction of your life?
+X,Wheel of Fortune,Noun,timing,"Is it the wrong time for something, or are you just not ready yet?"
+X,Wheel of Fortune,Verb,adapt,What have you adapted to so well that you forgot it was once hard?
+X,Wheel of Fortune,Verb,accept,What's out of your hands that you could stop fighting?
+X,Wheel of Fortune,Verb,flow,"When do you feel things flowing easily, and what makes that happen?"
+X,Wheel of Fortune,Verb,embrace,What unexpected turn could you embrace instead of resist?
+X,Wheel of Fortune,Verb,seize,What opportunity is in front of you right now that you could seize?
+XI,Justice,Adjective,honest,What would an honest look at your week show about your priorities?
+XI,Justice,Adjective,clear,"What would you decide if you could see the situation clearly, without hope or fear?"
+XI,Justice,Adjective,impartial,How would a neutral outsider describe a conflict you're in?
+XI,Justice,Adjective,rightful,What's rightfully yours that you've been hesitant to claim?
+XI,Justice,Adjective,sober,What looks different once the excitement or frustration wears off?
+XI,Justice,Noun,truth,"What truth have you been softening, for yourself or for others?"
+XI,Justice,Noun,fairness,"Where are you giving more than you get, or getting more than you give?"
+XI,Justice,Noun,balance,Which side of your life is getting too much weight right now?
+XI,Justice,Noun,consequence,"What consequence of a past choice are you still living with, good or bad?"
+XI,Justice,Noun,judgment,"Who are you judging harshly, and would you judge yourself the same way?"
+XI,Justice,Verb,weigh,"What decision are you weighing, and what does each side really cost?"
+XI,Justice,Verb,decide,What would you decide today if you trusted the information you already have?
+XI,Justice,Verb,own,"What mistake could you own up to, even just to yourself?"
+XI,Justice,Verb,correct,What small course correction would make a big difference?
+XI,Justice,Verb,settle,What unfinished matter would you like to settle?
+XII,The Hanged Man,Adjective,patient,What are you rushing that would turn out better if you were patient?
+XII,The Hanged Man,Adjective,quiet,What could you learn by staying quiet in a conversation where you'd usually jump in?
+XII,The Hanged Man,Adjective,willing,What are you willing to give up for something that matters more?
+XII,The Hanged Man,Adjective,fresh,What would you notice if you looked at a familiar problem from a fresh angle?
+XII,The Hanged Man,Adjective,deliberate,Where could a deliberate pause help more than another push?
+XII,The Hanged Man,Noun,pause,What would happen if you pressed pause on one thing for a week?
+XII,The Hanged Man,Noun,perspective,How would someone who disagrees with you see your situation?
+XII,The Hanged Man,Noun,surrender,What fight could you surrender without really losing anything?
+XII,The Hanged Man,Noun,stillness,What becomes clear when you stop moving for a while?
+XII,The Hanged Man,Noun,waiting,"What are you waiting for, and what can you do while you wait?"
+XII,The Hanged Man,Verb,linger,Which moment from recently would you like to linger in a little longer?
+XII,The Hanged Man,Verb,wait,What decision could wait a few days without any harm?
+XII,The Hanged Man,Verb,release,What expectation could you release to feel lighter?
+XII,The Hanged Man,Verb,reconsider,What opinion of yours might be worth reconsidering?
+XII,The Hanged Man,Verb,yield,Where would yielding a little open up something better?
+XIII,Death,Adjective,final,"What chapter of your life is ending, and what would a good final page look like?"
+XIII,Death,Adjective,natural,What has run its natural course and is ready to end?
+XIII,Death,Adjective,necessary,What necessary ending have you been putting off?
+XIII,Death,Adjective,quiet,What has ended quietly in your life without you marking it?
+XIII,Death,Adjective,inevitable,What inevitable change could you prepare for now instead of later?
+XIII,Death,Noun,ending,Which ending in your past made room for something better?
+XIII,Death,Noun,transition,What transition are you in the middle of right now?
+XIII,Death,Noun,closure,What do you need to feel closure on something that's already over?
+XIII,Death,Noun,change,"Who were you before your last big change, and what did you keep?"
+XIII,Death,Noun,renewal,What would renewal look like in one tired area of your life?
+XIII,Death,Verb,release,What are you holding on to that has already let go of you?
+XIII,Death,Verb,end,What could you end this week to free up time or energy?
+XIII,Death,Verb,clear,"What could you clear out, at home or in your head, to make space?"
+XIII,Death,Verb,shed,Which old version of yourself are you ready to shed?
+XIII,Death,Verb,transform,What struggle has transformed into a strength over time?
+XIV,Temperance,Adjective,measured,Where would a measured amount serve you better than all or nothing?
+XIV,Temperance,Adjective,gentle,What would a gentler pace look like this week?
+XIV,Temperance,Adjective,patient,Which slow process could you trust instead of hurrying?
+XIV,Temperance,Adjective,steady,What steady habit keeps your days on an even keel?
+XIV,Temperance,Adjective,careful,Where do you need to be more careful with your energy?
+XIV,Temperance,Noun,balance,"What does a balanced day look like for you, and when did you last have one?"
+XIV,Temperance,Noun,moderation,What do you overdo when you're stressed?
+XIV,Temperance,Noun,harmony,Which parts of your life are pulling against each other right now?
+XIV,Temperance,Noun,blend,What two interests could you blend into something new?
+XIV,Temperance,Noun,calm,What helps you stay calm without shutting down?
+XIV,Temperance,Verb,pour,"Where are you pouring most of your energy, and is it the right place?"
+XIV,Temperance,Verb,temper,Which strong reaction could you temper before it happens again?
+XIV,Temperance,Verb,pace,How could you pace yourself so the week doesn't end in exhaustion?
+XIV,Temperance,Verb,combine,What two things you already do could you combine to save time?
+XIV,Temperance,Verb,moderate,"What could you do a little less of, and what a little more of?"
+XV,The Devil,Adjective,comfortable,What comfortable habit is quietly costing you something?
+XV,The Devil,Adjective,familiar,What familiar pattern do you fall into even though you know where it leads?
+XV,The Devil,Adjective,hidden,What hidden reward keeps you coming back to a habit you'd like to drop?
+XV,The Devil,Adjective,heavy,What feels heavy to carry that you're no longer required to carry?
+XV,The Devil,Adjective,stubborn,"Where is your stubbornness protecting you, and where is it holding you back?"
+XV,The Devil,Noun,habit,Which habit would you change first if it were easy?
+XV,The Devil,Noun,attachment,What are you attached to that you'd be fine without?
+XV,The Devil,Noun,temptation,"What temptation do you give in to most, and what are you really looking for in it?"
+XV,The Devil,Noun,craving,"What are you craving lately, beneath the obvious thing?"
+XV,The Devil,Noun,dependence,"What do you depend on to get through the day, and does it serve you?"
+XV,The Devil,Verb,notice,What do you reach for automatically when you're bored or stressed?
+XV,The Devil,Verb,loosen,Which rule you've set for yourself could you loosen?
+XV,The Devil,Verb,question,What story about yourself have you never questioned?
+XV,The Devil,Verb,release,What could you let go of that only seems to hold you in place?
+XV,The Devil,Verb,break,"What cycle would you most like to break, and what's the first crack?"
+XVI,The Tower,Adjective,sudden,What sudden change turned out to be a turning point?
+XVI,The Tower,Adjective,abrupt,When did an abrupt ending clear the way for something better?
+XVI,The Tower,Adjective,unexpected,What unexpected event taught you the most about yourself?
+XVI,The Tower,Adjective,jarring,What jarring piece of feedback was more right than you wanted it to be?
+XVI,The Tower,Adjective,necessary,What necessary disruption have you been avoiding?
+XVI,The Tower,Noun,upheaval,How did you get through your last big upheaval?
+XVI,The Tower,Noun,collapse,"What plan fell apart, and what did it leave room for?"
+XVI,The Tower,Noun,revelation,What revelation changed how you see someone close to you?
+XVI,The Tower,Noun,rupture,"What relationship or routine broke, and what did you learn from it?"
+XVI,The Tower,Noun,awakening,What woke you up to something you'd been ignoring?
+XVI,The Tower,Verb,release,What illusion are you ready to release?
+XVI,The Tower,Verb,rebuild,"If you rebuilt one part of your life from scratch, what would you do differently?"
+XVI,The Tower,Verb,brace,What could you do now so you're ready for a change you can see coming?
+XVI,The Tower,Verb,surrender,What would it feel like to stop holding up something that wants to fall?
+XVI,The Tower,Verb,adapt,What's one thing you could adjust after a recent surprise?
+XVII,The Star,Adjective,quiet,What quiet hope have you carried for a long time?
+XVII,The Star,Adjective,gentle,What gentle encouragement do you need to hear right now?
+XVII,The Star,Adjective,steady,What steady source of light do you turn to in dark stretches?
+XVII,The Star,Adjective,open,What would you dare to hope for if you stayed open to it?
+XVII,The Star,Adjective,bright,What's the brightest spot in your life right now?
+XVII,The Star,Noun,hope,"What are you hopeful about, even if you haven't said it aloud?"
+XVII,The Star,Noun,renewal,What renews your energy when you're running on empty?
+XVII,The Star,Noun,faith,"What do you have faith in, even without proof?"
+XVII,The Star,Noun,healing,What in you has healed more than you realize?
+XVII,The Star,Noun,inspiration,Who or what inspired you recently?
+XVII,The Star,Verb,wish,"If you could make one wish for the coming year, what would it be?"
+XVII,The Star,Verb,heal,What would help you heal from something that still stings?
+XVII,The Star,Verb,trust,What would you do if you trusted that things will work out?
+XVII,The Star,Verb,restore,What could you do this week to restore your energy?
+XVII,The Star,Verb,believe,What do you believe about your future that keeps you going?
+XVIII,The Moon,Adjective,uncertain,"What feels uncertain right now, and what do you know for sure?"
+XVIII,The Moon,Adjective,hazy,"What's hazy about your next step, and what would bring it into focus?"
+XVIII,The Moon,Adjective,hidden,What hidden worry is shaping your choices?
+XVIII,The Moon,Adjective,restless,What keeps you restless at night?
+XVIII,The Moon,Adjective,dreamlike,What memory feels almost dreamlike now?
+XVIII,The Moon,Noun,illusion,What illusion about yourself or someone else might be fading?
+XVIII,The Moon,Noun,doubt,"What doubt keeps coming back, and is it a warning or just noise?"
+XVIII,The Moon,Noun,mystery,What don't you fully understand about why you feel the way you do?
+XVIII,The Moon,Noun,dream,"What recent dream stayed with you, and why might it have?"
+XVIII,The Moon,Noun,fear,What fear is louder at night than in the morning?
+XVIII,The Moon,Verb,question,What assumption could you question before acting on it?
+XVIII,The Moon,Verb,wait,What could you wait on until things become clearer?
+XVIII,The Moon,Verb,navigate,How are you finding your way through something unclear right now?
+XVIII,The Moon,Verb,drift,"Where have you been drifting, and do you like where it's taking you?"
+XVIII,The Moon,Verb,observe,What would you notice if you observed your mood for a day without judging it?
+XIX,The Sun,Adjective,bright,What made today a little brighter?
+XIX,The Sun,Adjective,simple,What simple pleasure do you never get tired of?
+XIX,The Sun,Adjective,open,Who do you feel most open and relaxed around?
+XIX,The Sun,Adjective,radiant,"When did you last feel truly radiant, fully yourself?"
+XIX,The Sun,Adjective,golden,What golden moment from this year would you like to remember?
+XIX,The Sun,Noun,joy,What brings you joy that has nothing to do with being productive?
+XIX,The Sun,Noun,vitality,When do you feel most alive in your body?
+XIX,The Sun,Noun,success,"What does success look like to you, in your own words rather than anyone else's?"
+XIX,The Sun,Noun,warmth,"Who brings warmth into your life, and have you told them?"
+XIX,The Sun,Noun,clarity,What became clear to you recently that was murky before?
+XIX,The Sun,Verb,celebrate,What small win could you celebrate today?
+XIX,The Sun,Verb,shine,Where do you shine without even trying?
+XIX,The Sun,Verb,play,When did you last play just for the fun of it?
+XIX,The Sun,Verb,enjoy,What could you enjoy more if you stopped judging it?
+XIX,The Sun,Verb,bloom,What part of you is starting to bloom?
+XX,Judgement,Adjective,clear,"Looking back clearly, what would you do differently?"
+XX,Judgement,Adjective,honest,What does an honest look at the past year tell you?
+XX,Judgement,Adjective,overdue,What overdue conversation or task keeps nagging at you?
+XX,Judgement,Adjective,quiet,What quiet realization has been building up in you?
+XX,Judgement,Adjective,sober,What do you see about an old decision now that the emotions have settled?
+XX,Judgement,Noun,awakening,What are you waking up to that you couldn't see before?
+XX,Judgement,Noun,reckoning,What would it take to finally face something you've been avoiding?
+XX,Judgement,Noun,calling,"What keeps calling you back, no matter how often you set it aside?"
+XX,Judgement,Noun,renewal,What fresh start would you give yourself if you could?
+XX,Judgement,Noun,reflection,"Looking back on the past year, what are you proudest of?"
+XX,Judgement,Verb,answer,What call or invitation are you ready to answer?
+XX,Judgement,Verb,rise,What would it mean to rise to the occasion in your current situation?
+XX,Judgement,Verb,review,"What would you keep, change and drop if you reviewed your last month?"
+XX,Judgement,Verb,forgive,"Who, including yourself, are you ready to forgive?"
+XX,Judgement,Verb,awaken,What part of you that's been dormant would you like to awaken?
+XXI,The World,Adjective,earned,What have you earned that you haven't let yourself enjoy yet?
+XXI,The World,Adjective,joyful,What joyful moment would you like to have more of?
+XXI,The World,Adjective,full,When did your life feel full rather than busy?
+XXI,The World,Adjective,quiet,What quiet accomplishment are you proud of that no one else noticed?
+XXI,The World,Adjective,lasting,What do you hope will last from this season of your life?
+XXI,The World,Noun,completion,"What are you close to completing, and what will finishing it give you?"
+XXI,The World,Noun,fulfillment,What makes you feel fulfilled at the end of the day?
+XXI,The World,Noun,arrival,Where have you arrived that you once only hoped to reach?
+XXI,The World,Noun,harmony,When do all the parts of your life feel in harmony?
+XXI,The World,Noun,celebration,How would you like to celebrate the end of this year?
+XXI,The World,Verb,complete,What loose end would feel good to finally tie up?
+XXI,The World,Verb,celebrate,"Who helped you get where you are, and how could you celebrate them?"
+XXI,The World,Verb,arrive,What would make you feel you've truly arrived?
+XXI,The World,Verb,rest,What would real rest look like after everything you've done this year?
+XXI,The World,Verb,return,What would you like to return to that you've drifted away from?
