@@ -4,7 +4,9 @@
 export type CsvRow = Record<string, string>;
 
 export function parseCsv(text: string): CsvRow[] {
-  const records = parseRecords(text);
+  // An export saved with a UTF-8 byte order mark would otherwise put U+FEFF in
+  // front of the first column's name, and every card would miss its "#".
+  const records = parseRecords(text.replace(/^\uFEFF/, ""));
   const [header, ...rows] = records;
   if (header === undefined) {
     return [];

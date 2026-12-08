@@ -23,6 +23,12 @@ test("parseCsv accepts CRLF line endings and skips blank lines", () => {
   ]);
 });
 
+test("parseCsv drops a UTF-8 byte order mark before the header", () => {
+  const rows = parseCsv("\uFEFF#,Card\n'0,The Fool\n");
+
+  expect(rows).toStrictEqual([{ "#": "'0", Card: "The Fool" }]);
+});
+
 test("stringifyCsv then parseCsv gives back the same rows", () => {
   fc.assert(
     fc.property(
