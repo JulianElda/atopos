@@ -5,18 +5,11 @@ import { version } from "$app/env";
 import { assets, immutable, prerendered } from "$app/manifest";
 import { self } from "$app/service-worker";
 
+import { precachePaths } from "#lib/offline/precache.ts";
+
 const CACHE = `atopos-${version}`;
 
-// enhanced-img writes each card in AVIF, WebP and JPEG, and fontsource ships
-// woff2 with a woff fallback. Every browser Atopos supports (Q-7) picks AVIF
-// and woff2, so the fallbacks are left for the network.
-const NOT_NEEDED = /\.(?:jpe?g|png|webp|woff)$/;
-
-const PRECACHE = [
-  ...immutable.map(({ path }) => path).filter((path) => !NOT_NEEDED.test(path)),
-  ...assets.map(({ path }) => path),
-  ...prerendered.map(({ path }) => path),
-];
+const PRECACHE = precachePaths(immutable, assets, prerendered);
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
