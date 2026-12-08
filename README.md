@@ -8,7 +8,10 @@ bun install
 just dev
 ```
 
-## Credits
+## License
 
-Card art: Pamela Colman Smith's illustrations for the Rider–Waite–Smith tarot
+The code is [MIT](LICENSE).
+
+The card art in `src/lib/decks/rws-major/art/` is not covered by that license:
+it is Pamela Colman Smith's illustrations for the Rider–Waite–Smith tarot
 (1909), in the public domain.
