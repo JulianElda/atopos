@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # atopos
 
 ## Project overview
