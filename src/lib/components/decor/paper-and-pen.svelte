@@ -8,16 +8,13 @@
   <div class="paper">
     <div
       class="line"
-      style:width="70%">
-    </div>
+      style:width="70%"></div>
     <div
       class="line"
-      style:width="85%">
-    </div>
+      style:width="85%"></div>
     <div
       class="line"
-      style:width="45%">
-    </div>
+      style:width="45%"></div>
   </div>
   <div class="pen">
     <div class="nib"></div>

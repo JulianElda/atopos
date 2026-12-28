@@ -226,22 +226,21 @@
 
   <div
     aria-hidden="true"
-    class="surface oak">
-  </div>
+    class="surface oak"></div>
   <div
     aria-hidden="true"
-    class="surface linen">
-  </div>
+    class="surface linen"></div>
 
   <div
     aria-hidden="true"
     class="glow"
     style:opacity={decorOn ? flicker.glow : 0}
     style:transform="translate(-50%, -50%) scale({flicker.glowScale})"
-    style:transition={flickering && decorOn
-      ? "opacity 120ms ease, transform 120ms ease"
-      : `opacity ${fade}ms ease, transform 120ms ease`}>
-  </div>
+    style:transition={
+      flickering && decorOn
+        ? "opacity 120ms ease, transform 120ms ease"
+        : `opacity ${fade}ms ease, transform 120ms ease`
+    }></div>
 
   <div
     class="decor"
@@ -280,11 +279,13 @@
       class:lifted={(stage === "table" && hovered) || riffleOut}
       class:visible={stage === "table" || riffle}
       style:transform={peekTransform}
-      style:transition={riffle
-        ? `transform ${190 * motion}ms ease-in-out, box-shadow ${190 * motion}ms ease`
-        : stage === "table"
-          ? `transform ${260 * motion}ms cubic-bezier(0.3, 0.7, 0.2, 1), box-shadow ${260 * motion}ms ease`
-          : "none"}>
+      style:transition={
+        riffle
+          ? `transform ${190 * motion}ms ease-in-out, box-shadow ${190 * motion}ms ease`
+          : stage === "table"
+            ? `transform ${260 * motion}ms cubic-bezier(0.3, 0.7, 0.2, 1), box-shadow ${260 * motion}ms ease`
+            : "none"
+      }>
       <CardBack />
     </span>
   </button>
@@ -294,9 +295,11 @@
     class:hidden={stage === "table" || stage === "settle"}
     class:under={stage === "riffle2" || stage === "riffle3"}
     style:transform={cardTransform}
-    style:transition={riffle
-      ? `transform ${190 * motion}ms ease-in-out`
-      : `transform ${600 * motion}ms ${EASE}`}>
+    style:transition={
+      riffle
+        ? `transform ${190 * motion}ms ease-in-out`
+        : `transform ${600 * motion}ms ${EASE}`
+    }>
     <div
       class="flip"
       style:transform="rotateY({stage === 'flipped' || shown ? 180 : 0}deg)"
