@@ -1,0 +1,10 @@
+[commands]
+"**/*.{js,jsx,ts,tsx}" = [
+  "oxlint --fix --no-error-on-unmatched-pattern",
+  "oxfmt --no-error-on-unmatched-pattern",
+]
+"**/*.{css,html,json,yaml,yml,md}" = "oxfmt --no-error-on-unmatched-pattern"
+"**/*.{svelte}" = [
+  "oxlint --fix --no-error-on-unmatched-pattern",
+  "oxfmt --no-error-on-unmatched-pattern",
+]
